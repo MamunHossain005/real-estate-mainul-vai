@@ -48,10 +48,9 @@ const Navbar: React.FC = () => {
       subItems: [
         { path: '/services/residential', label: 'Residential Properties' },
         { path: '/services/commercial', label: 'Commercial Spaces' },
-        { path: '/services/management', label: 'Property Management' },
+        { path: '/services/land', label: 'Land Development & Sales' },
         { path: '/services/investment', label: 'Investment Consulting' },
         { path: '/services/legal', label: 'Legal Services' },
-        { path: '/services/interior', label: 'Interior Design' },
       ]
     },
     { path: '/projects', label: 'Projects' },
